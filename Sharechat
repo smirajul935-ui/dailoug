@@ -1,0 +1,8 @@
+{
+  "redirect": false,
+  "redirect_url": "https://your-redirect-link.com",
+  "telegram": "https://t.me/your_channel",
+  "instagram": "https://instagram.com/your_username",
+  "youtube": "https://youtube.com/@your_channel",
+  "whatsapp": "https://chat.whatsapp.com/your_group_link"
+}
